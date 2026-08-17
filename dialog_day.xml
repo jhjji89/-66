@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#151A23">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="18dp" android:orientation="vertical">
+        <TextView android:id="@+id/tvDialogDay" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#D7A84A" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvDialogStage" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#AAB2C0" android:paddingBottom="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="الهدف" android:textColor="#D7A84A" android:textStyle="bold" />
+        <TextView android:id="@+id/tvGoal" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="white" android:paddingBottom="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="الدرس" android:textColor="#D7A84A" android:textStyle="bold" />
+        <TextView android:id="@+id/tvLesson" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="white" android:paddingBottom="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="مثال" android:textColor="#D7A84A" android:textStyle="bold" />
+        <TextView android:id="@+id/tvExample" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="white" android:paddingBottom="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="التمرين" android:textColor="#D7A84A" android:textStyle="bold" />
+        <TextView android:id="@+id/tvExercise" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="white" android:paddingBottom="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="المراجعة" android:textColor="#D7A84A" android:textStyle="bold" />
+        <TextView android:id="@+id/tvReview" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="white" android:paddingBottom="12dp" />
+        <EditText android:id="@+id/etNotes" android:layout_width="match_parent" android:layout_height="130dp" android:gravity="top" android:hint="اكتب تحليلك وملاحظاتك هنا..." android:textColor="white" android:textColorHint="#8E95A3" android:backgroundTint="#D7A84A" />
+        <TextView android:id="@+id/tvSrs" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#9EA6B5" android:paddingVertical="10dp" />
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="حفظ التحليل" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="قيّم تذكرك للدرس (0 = نسيت، 5 = تذكر تام)" android:textColor="#D7A84A" android:paddingTop="12dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnQ0" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="0" />
+            <Button android:id="@+id/btnQ1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="1" />
+            <Button android:id="@+id/btnQ2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="2" />
+            <Button android:id="@+id/btnQ3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="3" />
+            <Button android:id="@+id/btnQ4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="4" />
+            <Button android:id="@+id/btnQ5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="5" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
